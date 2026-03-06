@@ -1,0 +1,2 @@
+# extly
+Browser Extensions Directory
